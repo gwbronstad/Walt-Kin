@@ -1,0 +1,86 @@
+ <!DOCTYPE html> 
+<!--  https://validator.w3.org/#validate_by_upload+with_options  -->
+<html lang="en">
+<head> 
+	<title>Anne Whaling to Walt Bronstad 1963-12-22</title>
+	<link rel="icon" type="image/x-icon"  href="../pic/Micro/0Ico-Anne
+	.png">   
+	<meta http-equiv="content-type" content="text/html; charset=utf-8">
+	<meta name="description" content="Memoire">
+	<meta name="author" content="Gilbert Bronstad">
+	<meta name="changed" content="20261129">     <!--[{ change date }] -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel =stylesheet type="text/css" href="../css/aside.css">	
+<link rel =stylesheet type="text/css" href="../css/Pat-sLife.css">
+<link rel =stylesheet type="text/css" href="../css/Walt-KinPics.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<script>
+const params = new URLSearchParams(location.search);
+const person = params.get("person");
+const anchor = params.get("anchor");
+if (person) {
+    sessionStorage.setItem("personPage", person);
+}
+if (anchor) {
+    sessionStorage.setItem("personAnchor", anchor);
+}
+</script>
+</head>
+<body>
+
+ <div class="sticky-menu" style=" display: block;">
+<ul class="pagination">
+  <li><a href="#">TOP&nbsp; </a> </li>
+  <li><a href="#" id="returnPerson" style="display:none"></a> </li>
+  <li><a href="../index.html">Family List&nbsp; </a> </li>  
+  <li><a href="#context">Letter Context&nbsp; </a> </li>
+</ul>  
+</div>
+ <div class="newspaper"> 
+<header>
+<h3><b><u>Dec. 12, 1963 Letter from Anne Whaling to Walton Bronstad</u></b></h3>
+</header>
+<blockquote class="wiki cursive"><img class="mlr40px" src="../pic/Pinky/missing-pinky.png" alt="No picture of Anne Whaling"> 
+<p class="right">Apt 837, University Terrace&nbsp;<br>Ann Arbor, MI 48104</p>
+3320 Daniels<br>Dallas, TX  75205<br><br>
+<p>Dear Walton,</p><br>
+
+<p>Just a note to wish you well with exams, and to say that if the brief letter I mailed yesterday sounded depressed (and depressing) you mustn’t take it too seriously. I was still feeling weak when I wrote, but I am not seriously ill so far as we know. Apparently the combination of flu (that is a severe upper respiratory virus), and extreme fatigue, and some sort of resulting (probably) disturbance in the chemical balance just disabled me temporarily. I’m back at work and feeling much rested. As for your inquiry – I’m doing better in general, than I was last summer, so you will know that I can at least get to Arlington and back, if not very much more. You were perfectly right not to give it a thought – you are the one who matters. If I can know that you are trying to take care of yourself (and letting the people there help you, as I know they would like to) then it is well with me. If I can help a little too. I feel greatly privileged.</p><br>
+
+<p>You did not tell me when your exams begin are when you will get through. I’ve been wondering when you might go and how long your holiday is, whether Pat can get time off and so on. I’ve watched the reports of storms and more of their (I look every day at the national weather map and reports to see how you were faring.) and I hope driving conditions aren’t too bad. Surely you will find some pleasant way to spend a brief vacation. Do please send me a postcard., Wherever you are, and perhaps, when you feel rested, you will write to me about what you were thinking.</p><br>
+
+<p>Within a few days, I’ll be out from under the shadow of that short paper. Of course I was disappointed about the meeting, but the effect was a very useful one anyway. I really read my thesis for the first time (it’s better than I thought!) And incredibly enough, no one has done anything with the subject. There is no reason why I can’t get some articles out of it or so it seems to everyone who knows about it. I am sure that this, or something else like it is the thing I must do. The withdrawal seems necessary, and feels right although I may think of a society far in the future (which you will in someway, help to build) in which this will not be necessary, in which justice, generosity, and truth will matter more than elaborate rationalizations of the existing state of things)</p><br>
+
+<p>But I must not begin on a letter now and you haven’t time to read one in any case. However, I make no promise about the holidays. You’ll just have to forgive me if I spend some of my vacation putting down a few other things that I’ve been repressing all these weeks.</p><br>
+
+<p>One final matter. I have thought of sending the Davids a Christmas card. I gathered that you spoke to him over the telephone, but never actually got to meet him – I know you were too busy to do anything else, and of course he may have felt that you were especially interested. Since he hadn’t heard from you at first. I’ll try to work my note on these assumptions – but if I’m wrong, please let me know how I should proceed. I’m sure you can meet him eventually, and when he <u>sees</u> you, he will understand - he is like that. I will be thinking of you during the next difficult days, but even so not more than my custom – as I’ve tried to tell you before. You’re never far from my thoughts.</p><br>
+
+<p>Anne.</p><br>
+</blockquote>
+</div>
+<footer id="bottom" Class="HoneyDew" >
+<hr>
+<a href="#"><mark>Back to top</mark>&nbsp; </a>
+</footer>
+<script>
+const personPage =
+    sessionStorage.getItem("personPage");
+const personAnchor =
+    sessionStorage.getItem("personAnchor");
+if (personPage) {
+
+    let target = "../html/" + personPage;
+    if (personAnchor) {
+        target += "#" + personAnchor;
+    }
+    const returnLink =
+        document.getElementById("returnPerson");
+    returnLink.href = target;
+    returnLink.textContent =
+        "← Go Back";
+    returnLink.style.display = "inline";
+}
+</script>
+</body>
+</html>
