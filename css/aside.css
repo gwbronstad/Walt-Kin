@@ -227,6 +227,20 @@ div-sticky {
   padding: 0px;
 }
 
+.button {
+  background-color: hsla(59, 74%, 85%, 0.80);
+  border: 3px solid green;
+  color: black;
+  padding: 2px 6px;
+  margin: 0px 5px 0px 5px; 
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
 .pagination li a {
   display: block;
   padding: 2px 6px;   /* make buttons closer  4px 6px; 2025-12-17 */
@@ -267,7 +281,7 @@ div-sticky {
     border-bottom: 2px dotted #556B2F;  /~* Yale green *~/
     border-left: 2px solid LightCoral;  */
 	box-shadow: 4px 4px 8px  hsl(26, 91%, 35%);
-    box-shadow: 4px 4px 8px   #556B2F;  /* Yale Green  */	
+    /*box-shadow: 4px 4px 8px   #556B2F;   Yale Green  */	
     background-color: hsl(206, 100%, 85%);  /* ASC blue;  */		
   /*  background-color: #FddC5c;   yale yellow;  */	
     border-radius: 9px;	   
@@ -275,4 +289,12 @@ div-sticky {
    height: auto;
    min-height: 40px;
   cursor: pointer;
+ }
+ .margin-box {
+	 border: 1px solid Azure;
+     box-shadow: 4px 4px 3px Bisque;
+     padding: 8px 12px;
+     background-image: linear-gradient(180deg, white, #dddddd 40%, #cccccc);
+     border-radius: 5px;
+     margin-bottom: 10px;	 
  }

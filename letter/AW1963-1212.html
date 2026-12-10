@@ -8,13 +8,12 @@
 	<meta http-equiv="content-type" content="text/html; charset=utf-8">
 	<meta name="description" content="Memoire">
 	<meta name="author" content="Gilbert Bronstad">
-	<meta name="changed" content="20261129">     <!--[{ change date }] -->
+	<meta name="changed" content="20261210">     <!--[{ change date }] -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel =stylesheet type="text/css" href="../css/aside.css">	
 <link rel =stylesheet type="text/css" href="../css/Pat-sLife.css">
 <link rel =stylesheet type="text/css" href="../css/Walt-KinPics.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
 <script>
 const params = new URLSearchParams(location.search);
 const person = params.get("person");
@@ -28,20 +27,20 @@ if (anchor) {
 </script>
 </head>
 <body>
-
- <div class="sticky-menu" style=" display: block;">
+<div class="sticky-menu" style=" display: block;">
 <ul class="pagination">
-  <li><a href="#">TOP&nbsp; </a> </li>
+  <li><a href="#">TOP<br></a> </li>
   <li><a href="#" id="returnPerson" style="display:none"></a> </li>
-  <li><a href="../index.html">Family List&nbsp; </a> </li>  
-  <li><a href="#context">Letter Context&nbsp; </a> </li>
+  <li><a href="../index.html">Family<br>List&nbsp; </a> </li>  
+<!--  <li><a href="#context">Letter<br>Context&nbsp; </a> </li>-->
 </ul>  
+<button id="toggleFont" class="button" >Use Plain Font</button>
 </div>
  <div class="newspaper"> 
 <header>
 <h3><b><u>Dec. 12, 1963 Letter from Anne Whaling to Walton Bronstad</u></b></h3>
 </header>
-<blockquote class="wiki cursive"><img class="mlr40px" src="../pic/Pinky/missing-pinky.png" alt="No picture of Anne Whaling"> 
+<blockquote class="wiki cursive" id="letter" ><img class="mlr40px" src="../pic/Pinky/missing-pinky.png" alt="No picture of Anne Whaling"> 
 <p class="right">Apt 837, University Terrace&nbsp;<br>Ann Arbor, MI 48104</p>
 3320 Daniels<br>Dallas, TX  75205<br><br>
 <p>Dear Walton,</p><br>
@@ -69,7 +68,6 @@ const personPage =
 const personAnchor =
     sessionStorage.getItem("personAnchor");
 if (personPage) {
-
     let target = "../html/" + personPage;
     if (personAnchor) {
         target += "#" + personAnchor;
@@ -77,10 +75,20 @@ if (personPage) {
     const returnLink =
         document.getElementById("returnPerson");
     returnLink.href = target;
-    returnLink.textContent =
-        "← Go Back";
+    returnLink.textContent =  "Go Back";
     returnLink.style.display = "inline";
 }
+
+document.getElementById('toggleFont').addEventListener('click', function () {
+    const letter = document.getElementById('letter');
+
+    letter.classList.toggle('sansserif');
+
+    this.textContent =
+        letter.classList.contains('sansserif')
+        ? 'Use Cursive Font'
+        : 'Use Plain Font';
+});
 </script>
 </body>
 </html>

@@ -8,30 +8,23 @@
 	<meta http-equiv="content-type" content="text/html; charset=utf-8">
 	<meta name="description" content="Memoire">
 	<meta name="author" content="Gilbert Bronstad">
-	<meta name="changed" content="20261121">     <!--[{ change date }] -->
+	<meta name="changed" content="20261210">     <!--[{ change date }] -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel =stylesheet type="text/css" href="../css/aside.css">	
 <link rel =stylesheet type="text/css" href="../css/Pat-sLife.css">
 <link rel =stylesheet type="text/css" href="../css/Walt-KinPics.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
 <script>
-
 const params = new URLSearchParams(location.search);
-
 const person = params.get("person");
 const anchor = params.get("anchor");
-
 if (person) {
     sessionStorage.setItem("personPage", person);
 }
-
 if (anchor) {
     sessionStorage.setItem("personAnchor", anchor);
 }
-
 </script>
-
 </head>
 <body>
 
@@ -41,13 +34,14 @@ if (anchor) {
   <li><a href="#" id="returnPerson" style="display:none"></a> </li>
   <li><a href="../index.html">Family List&nbsp; </a> </li>  
   <li><a href="#context">Letter Context&nbsp; </a> </li>
-</ul>  
+</ul>
+<button id="toggleFont" class="button" >Use Plain Font</button>  
 </div>
  <div class="newspaper"> 
 <header>
-<h3><b><u>Sep. 26-Oct 27, 1963 Letter from Anne Whaling to Walton Bronstad</u></b></h3>
+<h3><b><u>Oct 27, 1963 Letter from Anne Whaling to Walton Bronstad</u></b></h3>
 </header>
-<blockquote class="wiki cursive" ><img class="mlr40px" src="../pic/Pinky/missing-pinky.png" alt="No picture of Anne Whaling"> 
+<blockquote class="wiki cursive" id="letter" ><img class="mlr40px" src="../pic/Pinky/missing-pinky.png" alt="No picture of Anne Whaling"> 
 <p class="right">Apt 837, University Terrace&nbsp;<br>Ann Arbor, MI 48104</p>
 3320 Daniels<br>Dallas, TX  75205<br><br>
 <p>Dear Walton,</p><br>
@@ -66,7 +60,7 @@ if (anchor) {
 
 <p>(The next day)</p><br>
 
-<p>Again I broke off after hours of completely feudal effort (I just counted eight pages that I have destroyed, and in two evenings of uninterrupted effort, I have used up my supply of paper.) as I’ve tried to analyze this unprecedented failure, I think it’s first, my fear of troubling you in any possible way when you already under so many kinds of strain. But this simple alternative, a shallow conventional letter, which is completely false. (as almost all letters are) is also we intolerable. I faced the same problem, always in talking to you, but it seemed possible to meet it then, and I thought that I could write the same way. Perhaps the trouble is that the communication which seemed so simple and natural and so sure, was broken off before you left, after August 4 without warning and without any explanation or clue (that I have been able to find, though I have tried very hard.) it is inevitable, I suppose, that I should question everything now, but even so, if I just have time, I’m sure I can write something acceptable.  </p><br>
+<p>Again I broke off after hours of completely futile effort (I just counted eight pages that I have destroyed, and in two evenings of uninterrupted effort, I have used up my supply of paper.) as I’ve tried to analyze this unprecedented failure, I think it’s first, my fear of troubling you in any possible way when you already under so many kinds of strain. But this simple alternative, a shallow conventional letter, which is completely false. (as almost all letters are) is also we intolerable. I faced the same problem, always in talking to you, but it seemed possible to meet it then, and I thought that I could write the same way. Perhaps the trouble is that the communication which seemed so simple and natural and so sure, was broken off before you left, after August 4 without warning and without any explanation or clue (that I have been able to find, though I have tried very hard.) it is inevitable, I suppose, that I should question everything now, but even so, if I just have time, I’m sure I can write something acceptable.  </p><br>
 
 <p>(Tuesday morning)</p><br>
 
@@ -95,32 +89,32 @@ if (anchor) {
 <a href="#"><mark>Back to top</mark>&nbsp; </a>
 </footer>
 <script>
-
 const personPage =
     sessionStorage.getItem("personPage");
-
 const personAnchor =
     sessionStorage.getItem("personAnchor");
-
 if (personPage) {
-
     let target = "../html/" + personPage;
-
     if (personAnchor) {
         target += "#" + personAnchor;
     }
-
     const returnLink =
         document.getElementById("returnPerson");
-
     returnLink.href = target;
-
-    returnLink.textContent =
-        "← Go Back";
-
+    returnLink.textContent =   "Go Back";
     returnLink.style.display = "inline";
 }
 
+document.getElementById('toggleFont').addEventListener('click', function () {
+    const letter = document.getElementById('letter');
+
+    letter.classList.toggle('sansserif');
+
+    this.textContent =
+        letter.classList.contains('sansserif')
+        ? 'Use Cursive Font'
+        : 'Use Plain Font';
+});
 </script>
 </body>
 </html>

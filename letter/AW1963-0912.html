@@ -8,30 +8,23 @@
 	<meta http-equiv="content-type" content="text/html; charset=utf-8">
 	<meta name="description" content="Memoire">
 	<meta name="author" content="Gilbert Bronstad">
-	<meta name="changed" content="20261121">     <!--[{ change date }] -->
+	<meta name="changed" content="20261210">     <!--[{ change date }] -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel =stylesheet type="text/css" href="../css/aside.css">	
 <link rel =stylesheet type="text/css" href="../css/Pat-sLife.css">
 <link rel =stylesheet type="text/css" href="../css/Walt-KinPics.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
 <script>
-
 const params = new URLSearchParams(location.search);
-
 const person = params.get("person");
 const anchor = params.get("anchor");
-
 if (person) {
     sessionStorage.setItem("personPage", person);
 }
-
 if (anchor) {
     sessionStorage.setItem("personAnchor", anchor);
 }
-
 </script>
-
 </head>
 <body>
 
@@ -42,12 +35,13 @@ if (anchor) {
   <li><a href="../index.html">Family List&nbsp; </a> </li>  
   <li><a href="#context">Letter Context&nbsp; </a> </li>
 </ul>  
+<button id="toggleFont" class="button" >Use Plain Font</button>
 </div>
 <div class="newspaper"> 
 <header>
 <h4><b><u>Sep. 12, 1963 Letter from Anne Whaling to Pat and Walt</u></b></h4>
 </header>
-<blockquote class="wiki cursive" ><img class="mlr40px" src="../pic/Pinky/missing-pinky.png" alt="No picture of Anne Whaling"> 
+<blockquote class="wiki cursive" id="letter" ><img class="mlr40px" src="../pic/Pinky/missing-pinky.png" alt="No picture of Anne Whaling"> 
 <p class="right">Apt 837, University Terrace&nbsp;<br>Ann Arbor, MI 48104</p>
 3320 Daniels<br>Dallas, TX  75205<br><br>
 <p>Dear Walton and Pat</p><br>
@@ -102,29 +96,30 @@ if (anchor) {
 
 const personPage =
     sessionStorage.getItem("personPage");
-
 const personAnchor =
     sessionStorage.getItem("personAnchor");
-
 if (personPage) {
-
     let target = "../html/" + personPage;
-
     if (personAnchor) {
         target += "#" + personAnchor;
     }
-
     const returnLink =
         document.getElementById("returnPerson");
-
     returnLink.href = target;
-
-    returnLink.textContent =
-        "← Go Back";
-
+    returnLink.textContent =   "← Go Back";
     returnLink.style.display = "inline";
 }
 
+document.getElementById('toggleFont').addEventListener('click', function () {
+    const letter = document.getElementById('letter');
+
+    letter.classList.toggle('sansserif');
+
+    this.textContent =
+        letter.classList.contains('sansserif')
+        ? 'Use Cursive Font'
+        : 'Use Plain Font';
+});
 </script>
 </body>
 </html>

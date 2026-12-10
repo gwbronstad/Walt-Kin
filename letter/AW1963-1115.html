@@ -8,23 +8,19 @@
 	<meta http-equiv="content-type" content="text/html; charset=utf-8">
 	<meta name="description" content="Memoire">
 	<meta name="author" content="Gilbert Bronstad">
-	<meta name="changed" content="20261129">     <!--[{ change date }] -->
+	<meta name="changed" content="20261210">     <!--[{ change date }] -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel =stylesheet type="text/css" href="../css/aside.css">	
 <link rel =stylesheet type="text/css" href="../css/Pat-sLife.css">
 <link rel =stylesheet type="text/css" href="../css/Walt-KinPics.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
 <script>
 const params = new URLSearchParams(location.search);
-
 const person = params.get("person");
 const anchor = params.get("anchor");
-
 if (person) {
     sessionStorage.setItem("personPage", person);
 }
-
 if (anchor) {
     sessionStorage.setItem("personAnchor", anchor);
 }
@@ -33,19 +29,20 @@ if (anchor) {
 </head>
 <body>
 
- <div class="sticky-menu" style=" display: block;">
+<div class="sticky-menu" style=" display: block;">
 <ul class="pagination">
-  <li><a href="#">TOP&nbsp; </a> </li>
+  <li><a href="#">TOP<br></a> </li>
   <li><a href="#" id="returnPerson" style="display:none"></a> </li>
-  <li><a href="../index.html">Family List&nbsp; </a> </li>  
-  <li><a href="#context">Letter Context&nbsp; </a> </li>
-</ul>  
+  <li><a href="../index.html">Family<br>List&nbsp; </a> </li>  
+<!--  <li><a href="#context">Letter<br>Context&nbsp; </a> </li> -->
+</ul> 
+ <button id="toggleFont" class="button" >Use Plain Font</button>
 </div>
  <div class="newspaper"> 
 <header>
 <h3><b><u>Nov. 15, 1963 Letter from Anne Whaling to Walton Bronstad</u></b></h3>
 </header>
-<blockquote class="wiki cursive"><img class="mlr40px" src="../pic/Pinky/missing-pinky.png" alt="No picture of Anne Whaling"> 
+<blockquote class="wiki cursive" id="letter"><img class="mlr40px" src="../pic/Pinky/missing-pinky.png" alt="No picture of Anne Whaling"> 
 <p class="right">Apt 837, University Terrace&nbsp;<br>Ann Arbor, MI 48104</p>
 3320 Daniels<br>Dallas, TX  75205<br><br>
 <p>Dear Walton,</p><br>
@@ -57,8 +54,8 @@ if (anchor) {
 <p>The reasons you give now for considering such a move – the lack of interest (and the effort involved in work on this scale) – is undoubtedly a real one, but it is not one which any experienced student would consider important under these circumstances for two reasons. First, you are still in the stage of receiving, passively, information (inadequate) collected by others – all the real work of organization (of problems you have involved and into) and a changing what is incomplete, wrong or only half – right in existing ideas, is still ahead of you. I know, (and sad) that you would be dissatisfied with Things as they were, but what you cannot yet realize is that changing all this maybe immensely satisfying. It is still true that this field is the great frontier as far as man’s knowledge is concerned. The thing that has so far been too difficult for him, and thus a very obvious place where those who have been given more ability are needed. (Your government fellowship is recognition that need exist, and those who pay for it are those who do not have the ability, or the opportunity to give the service. I had never really thought of this until Miles said that he felt acutely an obligation to see all those who could not go to school, whose money made his work possible – he thought of them individually. Perhaps this is less important to you. I know, having observed things that Arlington, that in the culture, which surrounded you <!--(P5)-->. The private life absorbed every energy, was the only object of anyone’s concern. Any sense of responsibility in a larger scale had been obliterated. But I can’t help remembering that the first work of yours that impressed me deeply was startling evidence that you were not like the rest of them, and as I wrote recommendations, I knew that the most important thing I could say to a major University was that you were capable of caring about human beings, who were not a part of your private life. If you refuse now to consider this obligation – whatever the circumstances may seem to justify – I think you will find later that you have violated something quite fundamental in your own personality, as well as principles which mean much to you which are indirect conflict with the cultural patterns of Arlington and Birdville.</p><br>
 <p>The other point about interest is of course the canceling out of every normal response by the depression. The thing that has hurt so much about seeing you leave as you did was knowing that you could not possibly do very good work, respond normally to anything, as things were. (I have wondered what the men there would make of this – your unwillingness to communicate normally made misunderstanding and misjudgment of every kind almost inevitable. But I have tried to comfort myself with the thought that they have much experience and perhaps will judge more fairly than people at lower levels.)</p><br>
 <p>I am not questioning the genuineness of you. You’re feeling that the load of work is appalling without, <!--(P6)--></p><br>
-<p>(Marginalium 1)
-Was there any suggestion in the letters from McCain and Phillips that they had been heard from anyone at Michigan? Were they worried about you before you left? This is unlikely, of course since there was no personal contact, I think. (End M 1)</p><br>
+<div class="margin-box"><p>(Marginalium 1)
+Was there any suggestion in the letters from McCain and Phillips that they had been heard from anyone at Michigan? Were they worried about you before you left? This is unlikely, of course since there was no personal contact, I think. (End M 1)</p><br></div>
 <p>For the present, the interest which changes the feeling of a load completely (I know – it’s now 5:45 – I just paused to look at the morning paper, but otherwise I have not hesitated in the slow steady, putting down as much order as I can manage the simplest thing that I know no one else can or will try to say that I may not be able to say again – that you may not read, if things are as they were later in the summer – but there is no sense of effort involved because it seems so supremely important just to try, even if it seems hopeless)</p><br>
 <p>What remains is the depression. If you could have the services of a specialist – my first thought, of course – you could have to cooperate by giving him a history, the information necessary if he is to do anything more than apply formulas on the basis of conjecture. I simply do not believe you will do this. I have long observed that it is your habit to give a reason for what you do, which is perfectly true, but may not be – is not usually – the only reason or even the operative reason. This is a way Indicating that you do not wish to give your reason (e.g. when you refused to stop to talk for even five or 10 minutes the day you left because the paper boy had to be paid.) of course I understand this, but a Doctor Who did not know you would not, and this might throw everything off when he tried to arrive at conclusions. </p><br>
 <p>It is just here that I decided – following this train of thought when I woke after an hour and a <!--(P7)-->. half of sleep – that I must state more plainly than before what I have seen. Perhaps even this may help you make things clear to a specialist eventually.</p><br>
@@ -83,32 +80,31 @@ Was there any suggestion in the letters from McCain and Phillips that they had b
 <a href="#"><mark>Back to top</mark>&nbsp; </a>
 </footer>
 <script>
-
 const personPage =
     sessionStorage.getItem("personPage");
-
 const personAnchor =
     sessionStorage.getItem("personAnchor");
-
 if (personPage) {
-
     let target = "../html/" + personPage;
-
     if (personAnchor) {
         target += "#" + personAnchor;
     }
-
     const returnLink =
         document.getElementById("returnPerson");
-
     returnLink.href = target;
-
-    returnLink.textContent =
-        "← Go Back";
-
+    returnLink.textContent =  "Go Back";
     returnLink.style.display = "inline";
 }
+document.getElementById('toggleFont').addEventListener('click', function () {
+    const letter = document.getElementById('letter');
 
+    letter.classList.toggle('sansserif');
+
+    this.textContent =
+        letter.classList.contains('sansserif')
+        ? 'Use Cursive Font'
+        : 'Use Plain Font';
+});
 </script>
 </body>
 </html>

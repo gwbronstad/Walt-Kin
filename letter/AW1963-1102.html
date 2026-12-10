@@ -8,46 +8,40 @@
 	<meta http-equiv="content-type" content="text/html; charset=utf-8">
 	<meta name="description" content="Memoire">
 	<meta name="author" content="Gilbert Bronstad">
-	<meta name="changed" content="20261121">     <!--[{ change date }] -->
+	<meta name="changed" content="20261210">     <!--[{ change date }] -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel =stylesheet type="text/css" href="../css/aside.css">	
 <link rel =stylesheet type="text/css" href="../css/Pat-sLife.css">
 <link rel =stylesheet type="text/css" href="../css/Walt-KinPics.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
 <script>
-
 const params = new URLSearchParams(location.search);
-
 const person = params.get("person");
 const anchor = params.get("anchor");
-
 if (person) {
     sessionStorage.setItem("personPage", person);
 }
-
 if (anchor) {
     sessionStorage.setItem("personAnchor", anchor);
 }
-
 </script>
-
 </head>
 <body>
 
  <div class="sticky-menu" style=" display: block;">
 <ul class="pagination">
-  <li><a href="#">TOP&nbsp; </a> </li>
+  <li><a href="#">TOP<br></a> </li>
   <li><a href="#" id="returnPerson" style="display:none"></a> </li>
-  <li><a href="../index.html">Family List&nbsp; </a> </li>  
-  <li><a href="#context">Letter Context&nbsp; </a> </li>
-</ul>  
+  <li><a href="../index.html">Family<br>List&nbsp; </a> </li>  
+  <li><a href="#context">Letter<br>Context&nbsp; </a> </li>
+</ul> 
+<button id="toggleFont" class="button" >Use Plain Font</button> 
 </div>
 <div class="newspaper">  
 <header>
 <h3><b><u>Nov. 2, 1963 Letter from Anne Whaling to Walton Bronstad</u></b></h3>
 </header>
-<blockquote class="wiki cursive"><img class="mlr40px" src="../pic/Pinky/missing-pinky.png" alt="No picture of Anne Whaling"> 
+<blockquote class="wiki cursive" id="letter"><img class="mlr40px" src="../pic/Pinky/missing-pinky.png" alt="No picture of Anne Whaling"> 
 <p class="right">Apt 837, University Terrace&nbsp;<br>Ann Arbor, MI 48104</p>
 3320 Daniels<br>Dallas, TX  75205<br><br>
 <p>Dear Walton,</p>
@@ -70,10 +64,10 @@ if (anchor) {
 
 <p>You have asked what I think, but perhaps you know already what I would say. You sound strained to the point of breaking, and nothing can possibly seem bright when you feel that way. Please don’t let yourself decide anything just yet you cannot possibly judge the academic problem fairly – wait until people have had a chance to observe a little longer and know you better. You’ll just have to trust them a little, if not completely. The plans and judgments that were made last spring, quite objectively, by people with a great deal of experience, are a far safer ground for decision than what you feel now. If you are at a great disadvantage and have grounds to be made up, people there will know that, and if you have the courage to hold on, I think it’s overwhelmingly likely that they will help you. Gradually, you will find that other students feel the same way (who you least expected</p><br>
 
-<p>As for the interest – you could not possibly feel anything like a normal interest in anything<!--(P 12).--> right now. I would not give that a moment, fault. If you do find that you are very strongly drawn to biology (the branch of things) you can almost certainly find your way into it, but only on the other side of what you’re doing now. In that case, it would be not just a change (instability) are a step backward (returning to Texas) but going ahead into something specialized. Medical school seems to be much further from what you can what you are suited to than this – assuming that you could cover the prerequisites now the grueling ordeal of the work, even in Texas, I have observed and the revolting aspect of it (beginning with gross anatomy and continuing of actual clinical work will the thoroughly revolting live specimens – Dudley, who is a sample, thick skin, normal type he just decided that he wants to teach!“ Would be terribly difficult for you, at least until you are completely out from under the shadow of the depression. After you have survived a year of this, and when people there can know you, there it might be different, but even than not at the U of Texas middle school*(whatever the reason may be for you thinking of Texas, I think I know that if you simply gave up and came back, you would never be free of a feeling of guilt and failure, even if you meant southwestern here, I’ve known the Dean in charge of admission and know his view on motivation he would not be sympathetic.</p><br>
+<p>As for the interest – you could not possibly feel anything like a normal interest in anything<!--(P 12).--> right now. I would not give that a moment, fault. If you do find that you are very strongly drawn to biology (the branch of things) you can almost certainly find your way into it, but only on the other side of what you’re doing now. In that case, it would be not just a change (instability) are a step backward (returning to Texas) but going ahead into something specialized. Medical school seems to be much further from what you can what you are suited to than this – assuming that you could cover the prerequisites now the grueling ordeal of the work, even in Texas, I have observed and the revolting aspect of it (beginning with gross anatomy and continuing of actual clinical work will the thoroughly revolting live specimens – Dudley, who is a sample, thick skin, normal type he just decided that he wants to teach!“ Would be terribly difficult for you, at least until you are completely out from under the shadow of the depression. After you have survived a year of this, and when people there can know you, there it might be different, but even than not at the U of Texas middle school <mark>*1 </mark>(whatever the reason may be for you thinking of Texas, I think I know that if you simply gave up and came back, you would never be free of a feeling of guilt and failure, even if you meant southwestern here, I’ve known the Dean in charge of admission and know his view on motivation he would not be sympathetic.</p><br>
 
-<p>I do think that mid schools are more likely than any other to heavily factors like uncertainty about interest in change people can’t unless they are completely on track.
-*it is very low ranking academically, even by Texas standards has been for years – and Galveston is a perfectly dreadful place. My parents were sit there for a few months, just before my father retired. Nothing would induce me to go there for any reason.<!--(P 13).--></p><br>
+<p>I do think that mid schools are more likely than any other to heavily factors like uncertainty about interest in change people can’t unless they are completely on track.</p><br>
+
 
 <p>If you came because Pat insisted if you came back with a good degree to help raise the level of things, that might be different – but if you just stay here, you cannot help. (I am surrounded by excellent people who are so limited limited in experience in observation that they can do nothing but perpetuate things as they are.)</p><br>
 
@@ -96,6 +90,7 @@ With love.</p><br>
 <p>Surely, there is someone there who can clarify things for Pat and make it possible for her to see what is involved. (I know that she wants more than anything else to do what is best for you.) But if, in the nerve-racking uncertainty of the moment, you also are overwhelmed by a longing for return to the simple world of high school(or Arlington) remember that you had led the life of a co-op student in every possible respect, incomplete conformity with the patterns of life, Pat, New, for more than a year before you (RI) ever spoke of the possibility of a change, and I certainly do not need to remind you of the desperate need for a radical change, evident in declining grades, and in general deterioration, that we all saw then. (Pat herself must have seen it to some degree because she was willing to follow you.)</p><br>
 
 <p>Please do not let anything distort your saying and soberly, accurate judgment, not even the weariness and wretchedness of things as they are now. Things will change (“everything is in flux)“ and just how will not really matter as long as you do not consider knowingly, take a step backwards. Please try to care for yourself – if you will, then things will be well for those who depend on you and won’t above all things, for you to be happy.</p><br>
+<div class="margin-box"><p> <mark>*1 </mark>it is very low ranking academically, even by Texas standards has been for years – and Galveston is a perfectly dreadful place. My parents were sit there for a few months, just before my father retired. Nothing would induce me to go there for any reason.<!--(P 13).--></p></div>
 </blockquote>
 <blockquote id="context" class="context"><img class="mlr40px" src="../pic/Pinky/Walt-pinky.png" alt="picture Walt Bronstad"><strong>Letter's Context</strong>
  <p class="right">2026-11-18</p> 
@@ -124,32 +119,31 @@ With love.</p><br>
 <a href="#"><mark>Back to top</mark>&nbsp; </a>
 </footer>
 <script>
-
 const personPage =
     sessionStorage.getItem("personPage");
-
 const personAnchor =
     sessionStorage.getItem("personAnchor");
-
 if (personPage) {
-
     let target = "../html/" + personPage;
-
     if (personAnchor) {
         target += "#" + personAnchor;
     }
-
     const returnLink =
         document.getElementById("returnPerson");
-
     returnLink.href = target;
-
-    returnLink.textContent =
-        "← Go Back";
-
+    returnLink.textContent =  "Go Back";
     returnLink.style.display = "inline";
 }
+document.getElementById('toggleFont').addEventListener('click', function () {
+    const letter = document.getElementById('letter');
 
+    letter.classList.toggle('sansserif');
+
+    this.textContent =
+        letter.classList.contains('sansserif')
+        ? 'Use Cursive Font'
+        : 'Use Plain Font';
+});
 </script>
 </body>
 </html>
